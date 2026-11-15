@@ -1,8 +1,9 @@
 :root {
-  --primary-color: #264653;     /* Dark slate blue */
-  --secondary-color: #e9c46a;   /* Light golden yellow */
-  --accent1-color: #2a9d8f;     /* Teal / Mint */
-  --accent2-color: #f4a261;     /* Warm sand */
+  --primary-color: #264653;
+  /* Dark slate blue */
+  --secondary-color: #e9c46a;
+  /* Light golden yellow */
+
   --heading-font: "Georgia", serif;
   --body-font: Arial, Helvetica, sans-serif;
 }
@@ -20,7 +21,9 @@ body {
 }
 
 /* Limit page width and center content */
-header, main, footer {
+header,
+main,
+footer {
   width: 840px;
   margin: 0 auto;
 }
@@ -57,12 +60,16 @@ nav a:hover {
 }
 
 /* Typography */
-h1, h2 {
+h1,
+h2 {
   font-family: var(--heading-font);
   color: var(--primary-color);
 }
 
-nav, p, section, article {
+nav,
+p,
+section,
+article {
   margin: 16px;
   padding: 8px;
 }
